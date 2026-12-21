@@ -27,6 +27,7 @@ I enjoy solving problems, learning new technologies, and turning ideas into prac
 - Git & GitHub
 - VS Code
 - Postman
+- Docker
 
 ### 💻 Featured Projects
 
