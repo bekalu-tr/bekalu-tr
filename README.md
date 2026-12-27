@@ -18,16 +18,19 @@ I enjoy solving problems, learning new technologies, and turning ideas into prac
 - Node.js
 - Express.js
 - REST APIs
+- Java
 
 **Database**
 - MongoDB
 - PostgreSQL
+- MySQL
 
 **Tools**
 - Git & GitHub
 - VS Code
 - Postman
 - Docker
+- Redis
 
 ### 💻 Featured Projects
 
